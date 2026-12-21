@@ -37,6 +37,14 @@ jobs:
       - name: Build
         run: npm run build
 
+      - name: Prefix public asset URLs
+        run: |
+          find out -type f \( -name '*.html' -o -name '*.css' -o -name '*.js' -o -name '*.json' \) -print0 |
+            xargs -0 sed -i \
+              -e 's|/assets/|/tp-v2/assets/|g' \
+              -e 's|/logo\.png|/tp-v2/logo.png|g' \
+              -e 's|/icon\.png|/tp-v2/icon.png|g'
+
       - name: Upload static site
         uses: actions/upload-pages-artifact@v3
         with:
