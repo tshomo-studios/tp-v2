@@ -6,27 +6,27 @@ import MouseFollower from "./components/mouse-follower";
 
 export const metadata = {
   "metadataBase": new URL(SITE_ORIGIN || "http://localhost:3000"),
-  "title": "Portavia",
-  "description": "Portavia is a clean Framer template for showcasing creative work. Perfect for designers and creatives.",
+  "title": "Thapelo Ramahlo Portfolio",
+  "description": "The portfolio of Thapelo Ramahlo, a South African designer creating meaningful digital experiences, visual identities, and engaging web design.",
   "robots": "max-image-preview:large",
   "alternates": {
     "canonical": "/"
   },
   "openGraph": {
-    "title": "Portavia",
-    "description": "Portavia is a clean Framer template for showcasing creative work. Perfect for designers and creatives.",
+    "title": "Thapelo Ramahlo Portfolio",
+    "description": "Explore the portfolio of Thapelo Ramahlo, a South African designer creating meaningful digital experiences and visual identities.",
     "type": "website",
     "url": "/",
     "images": [
-      "https://framerusercontent.com/images/E1WpqVmKDy3dfBvA5ZUr05iM.jpg"
+      "/assets/cloned/images/hero-portrait.png"
     ]
   },
   "twitter": {
     "card": "summary_large_image",
-    "title": "Portavia",
-    "description": "Portavia is a clean Framer template for showcasing creative work. Perfect for designers and creatives.",
+    "title": "Thapelo Ramahlo Portfolio",
+    "description": "Explore the portfolio of Thapelo Ramahlo, a South African designer creating meaningful digital experiences and visual identities.",
     "images": [
-      "https://framerusercontent.com/images/E1WpqVmKDy3dfBvA5ZUr05iM.jpg"
+      "/assets/cloned/images/hero-portrait.png"
     ]
   },
   "icons": {
